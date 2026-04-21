@@ -1,0 +1,140 @@
+/* Estilos Gerais para a Janela do Chat */
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f8f8f8;
+}
+
+/* --- Botão Flutuante --- */
+#chat-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #e91e63;
+  /* Rosa Confeitaria */
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 24px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s;
+  z-index: 1000;
+}
+
+#chat-button:hover {
+  transform: scale(1.1);
+}
+
+/* --- Container Principal do Chat --- */
+#chat-container {
+  position: fixed;
+  bottom: 100px;
+  right: 20px;
+  width: 320px;
+  height: 400px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  z-index: 999;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* --- Cabeçalho --- */
+#chat-header {
+  background-color: #e91e63;
+  /* Rosa Confeitaria */
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.close-btn {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* --- Janela de Mensagens --- */
+#chat-window {
+  flex-grow: 1;
+  padding: 10px;
+  overflow-y: auto;
+  background-color: #f9f9f9;
+  /* Fundo suave */
+  scroll-behavior: smooth;
+}
+
+/* Estilo das Mensagens */
+.message {
+  padding: 8px 12px;
+  border-radius: 15px;
+  margin-bottom: 10px;
+  max-width: 80%;
+  word-wrap: break-word;
+  font-size: 14px;
+}
+
+.user-message {
+  background-color: #ffe0b2;
+  /* Laranja suave (remete a doces) */
+  color: #333;
+  align-self: flex-end;
+  margin-left: auto;
+}
+
+.bot-message {
+  background-color: #f0f0f0;
+  /* Cinza claro */
+  color: #333;
+  align-self: flex-start;
+  margin-right: auto;
+  border: 1px solid #ccc;
+}
+
+/* --- Área de Input --- */
+#chat-input-area {
+  display: flex;
+  padding: 10px;
+  border-top: 1px solid #ddd;
+  background-color: white;
+}
+
+#user-input {
+  flex-grow: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  margin-right: 8px;
+  font-size: 14px;
+}
+
+#chat-input-area button {
+  background-color: #e91e63;
+  /* Rosa Confeitaria */
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.2s;
+}
+
+#chat-input-area button:hover {
+  background-color: #c2185b;
+  /* Rosa mais escuro */
+}
